@@ -64,24 +64,22 @@ namespace sync_async_oop
 
         private int Method1()
         {
-            int sum = 1;
-            for (int i = 1; i <= 10000000; i++)
+            double sum = 0;
+            for (int i = 1; i <= 50000000; i++)
             {
-                sum *= i % 10;
-                //sum += i % 10;
+                sum += Math.Sqrt(i % 10) + Math.Sin(i % 5);
             }
-            return sum;
+            return (int)sum;
         }
 
         private int Method2()
         {
-            int product = 1;
-            for (int i = 1; i <= 1000000000; i++)
+            double product = 1;
+            for (int i = 1; i <= 20000000; i++)
             {
-                product *= i % 5;
-                //product += i % 5;
+                product *= 1 + (i % 5) * 0.01; 
             }
-            return product;
+            return (int)product;
         }
 
     }
