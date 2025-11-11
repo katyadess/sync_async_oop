@@ -67,7 +67,8 @@ namespace sync_async_oop
             int sum = 0;
             for (int i = 1; i <= 10000000; i++)
             {
-                sum += i % 10;
+                sum *= i % 10;
+                //sum += i % 10;
             }
             return sum;
         }
@@ -77,7 +78,8 @@ namespace sync_async_oop
             int product = 1;
             for (int i = 1; i <= 1000000000; i++)
             {
-                product += i % 5;
+                product *= i % 5;
+                //product += i % 5;
             }
             return product;
         }
