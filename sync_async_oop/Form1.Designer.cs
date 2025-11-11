@@ -53,6 +53,7 @@
             btnRunAsync.TabIndex = 1;
             btnRunAsync.Text = "Run Async";
             btnRunAsync.UseVisualStyleBackColor = true;
+            btnRunAsync.Click += btnRunAsync_Click;
             // 
             // txtResults
             // 
