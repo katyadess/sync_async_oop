@@ -29,49 +29,48 @@
         private void InitializeComponent()
         {
             btnRunSync = new Button();
-            btnRunAsync = new Button();
             txtResults = new Label();
+            asyncResults = new Label();
             SuspendLayout();
             // 
             // btnRunSync
             // 
             btnRunSync.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            btnRunSync.Location = new Point(94, 68);
+            btnRunSync.Location = new Point(314, 57);
             btnRunSync.Name = "btnRunSync";
             btnRunSync.Size = new Size(167, 65);
             btnRunSync.TabIndex = 0;
-            btnRunSync.Text = "Run Sync";
+            btnRunSync.Text = "Run Program";
             btnRunSync.UseVisualStyleBackColor = true;
             btnRunSync.Click += btnRunSync_Click;
-            // 
-            // btnRunAsync
-            // 
-            btnRunAsync.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            btnRunAsync.Location = new Point(529, 68);
-            btnRunAsync.Name = "btnRunAsync";
-            btnRunAsync.Size = new Size(167, 65);
-            btnRunAsync.TabIndex = 1;
-            btnRunAsync.Text = "Run Async";
-            btnRunAsync.UseVisualStyleBackColor = true;
-            btnRunAsync.Click += btnRunAsync_Click;
             // 
             // txtResults
             // 
             txtResults.AutoSize = true;
             txtResults.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            txtResults.Location = new Point(328, 257);
+            txtResults.Location = new Point(65, 216);
             txtResults.Name = "txtResults";
-            txtResults.Size = new Size(68, 28);
+            txtResults.Size = new Size(113, 28);
             txtResults.TabIndex = 2;
-            txtResults.Text = "results";
+            txtResults.Text = "Sync results";
+            // 
+            // asyncResults
+            // 
+            asyncResults.AutoSize = true;
+            asyncResults.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            asyncResults.Location = new Point(65, 322);
+            asyncResults.Name = "asyncResults";
+            asyncResults.Size = new Size(117, 28);
+            asyncResults.TabIndex = 3;
+            asyncResults.Text = "Async esults";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(asyncResults);
             Controls.Add(txtResults);
-            Controls.Add(btnRunAsync);
             Controls.Add(btnRunSync);
             Name = "Form1";
             Text = "Form1";
@@ -82,7 +81,7 @@
         #endregion
 
         private Button btnRunSync;
-        private Button btnRunAsync;
         private Label txtResults;
+        private Label asyncResults;
     }
 }
