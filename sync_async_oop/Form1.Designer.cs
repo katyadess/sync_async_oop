@@ -59,7 +59,7 @@
             // 
             txtResults.AutoSize = true;
             txtResults.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            txtResults.Location = new Point(362, 257);
+            txtResults.Location = new Point(328, 257);
             txtResults.Name = "txtResults";
             txtResults.Size = new Size(68, 28);
             txtResults.TabIndex = 2;

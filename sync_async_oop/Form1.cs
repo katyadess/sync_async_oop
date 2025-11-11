@@ -28,7 +28,7 @@ namespace sync_async_oop
             }
         }
 
-        private async Task btnRunAsync_Click(object sender, EventArgs e)
+        private async void btnRunAsync_Click(object sender, EventArgs e)
         {
             try
             {
@@ -50,10 +50,9 @@ namespace sync_async_oop
         private int Method1()
         {
             int sum = 0;
-            for (int i = 1; i <= 100; i++)
+            for (int i = 1; i <= 10000000; i++)
             {
-                sum += i;
-                Task.Delay(10).Wait(); // Simulate work 
+                sum += i % 10;
             }
             return sum;
         }
@@ -61,10 +60,9 @@ namespace sync_async_oop
         private int Method2()
         {
             int product = 1;
-            for (int i = 1; i <= 10; i++)
+            for (int i = 1; i <= 1000000000; i++)
             {
-                product *= i;
-                Task.Delay(20).Wait(); // Simulate work 
+                product += i % 5;
             }
             return product;
         }
