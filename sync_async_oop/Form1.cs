@@ -64,7 +64,7 @@ namespace sync_async_oop
 
         private int Method1()
         {
-            int sum = 0;
+            int sum = 1;
             for (int i = 1; i <= 10000000; i++)
             {
                 sum *= i % 10;
